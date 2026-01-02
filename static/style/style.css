@@ -1,0 +1,138 @@
+.gradio-container,
+.gradio-container * {
+    box-shadow: none !important;
+}
+
+.gradio-container .gr-block,
+.gradio-container .gr-panel,
+.gradio-container .gr-box,
+.gradio-container .gr-group,
+.gradio-container .gr-form {
+    background: transparent !important;
+    border: none !important;
+}
+
+#chatbot {
+    height: 75vh !important;
+}
+
+.gr-chatbot {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.gr-chatbot > header,
+.gr-chatbot header,
+.gr-chatbot .header,
+.gr-chatbot .title {
+    display: none !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    pointer-events: none !important;
+}
+
+.gr-chatbot .toolbar,
+.gr-chatbot .actions,
+.gr-chatbot [role="toolbar"],
+.gr-chatbot [class*="toolbar"],
+.gr-chatbot [class*="action"] {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
+.gr-chatbot .message-actions,
+.gr-chatbot .bubble-actions,
+.gr-chatbot .actions-overlay {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
+.gr-chatbot button[aria-label],
+.gr-chatbot button[title],
+.gr-chatbot [data-testid],
+.gr-chatbot svg,
+.gr-chatbot path {
+    display: none !important;
+    pointer-events: none !important;
+}
+
+.gr-chatbot .message,
+.gr-chatbot .assistant,
+.gr-chatbot .user {
+    padding-right: 0 !important;
+    margin-right: 0 !important;
+}
+
+.gr-text-input textarea,
+.gradio-container textarea {
+    font-size: 16px;
+    resize: none !important;
+    overflow-y: hidden !important;
+    scrollbar-width: none !important; /* Firefox */
+}
+
+/* Chrome / Edge / Safari */
+.gr-text-input textarea::-webkit-scrollbar,
+.gradio-container textarea::-webkit-scrollbar {
+    width: 0 !important;
+    background: transparent !important;
+}
+
+/* Allow scrolling only while typing */
+.gr-text-input textarea:focus,
+.gradio-container textarea:focus {
+    overflow-y: auto !important;
+}
+
+.gr-button {
+    min-width: 90px;
+    font-size: 16px;
+}
+
+/* Keep layout stable */
+.gr-row {
+    align-items: center;
+}
+
+/* Title centered */
+h1 {
+    text-align: center;
+}
+
+/* =====================================================
+MOBILE OPTIMIZATION
+===================================================== */
+
+@media (max-width: 600px) {
+    .gr-button {
+        min-width: 56px !important;
+        font-size: 14px !important;
+    }
+
+    .gr-text-input textarea,
+    .gradio-container textarea {
+        font-size: 14px !important;
+    }
+
+    #chatbot{
+        height: 60vh !important;
+    }
+    
+    .gr-chatbot {
+        height: 300px !important;
+    }
+}
+
+/* =====================================================
+GLOBAL CLEANUP
+===================================================== */
+
+footer {
+    display: none !important;
+}

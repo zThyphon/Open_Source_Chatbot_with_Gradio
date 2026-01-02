@@ -1,0 +1,19 @@
+{
+   "app_name": "Gradio Chat",
+   "ai_name": "Gradio",
+   "llm_repo_id": "google/gemma-3-4b-it-qat-q4_0-gguf",
+   "llm_local_dir": "./models/gemma-3-4b-qat-q4_0-gguf",
+   "llm_path": "./models/gemma-3-4b-qat-q4_0-gguf/gemma-3-4b-it-q4_0.gguf",
+
+   "max_generated_tokens": 1024,
+   "max_context_tokens": 2048,
+   
+   "number_of_threads": 4,
+   "number_of_batch": 128,
+
+   "max_sent_chat_history_length": 20,
+   "ui_update_interval": 0.15,
+
+   "css_path": "./static/style/style.css",
+   "server_port": 9090
+}
